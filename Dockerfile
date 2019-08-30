@@ -43,7 +43,7 @@ RUN update-alternatives --install /usr/bin/clang clang /usr/bin/clang-6.0 100
 RUN update-alternatives --install /usr/bin/scan-build scan-build /usr/bin/scan-build-6.0 100
 
 ARG autoconf_archive=autoconf-archive-2018.03.13
-WORKDIR /tmp 
+WORKDIR /tmp
 RUN wget --quiet --show-progress --progress=dot:giga "http://mirror.kumi.systems/gnu/autoconf-archive/$autoconf_archive.tar.xz" \
 		&& tar -xf $autoconf_archive.tar.xz \
         && rm $autoconf_archive.tar.xz \
